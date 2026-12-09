@@ -4,7 +4,7 @@ A full-stack, enterprise-grade Car & Bike Rental Booking platform built with **R
 
 ---
 
-## 🌟 Key Features Implemented
+## 🌟 Key Features Implemented 
 
 ### 1. Customer Website
 - **Branding & Hero Search**: Rent a Car & Rent a Bike categories, multi-city selector (Ahmedabad, Surat, Vadodara, Rajkot, Mumbai), branch pickup point selection, and date/time pickers.
