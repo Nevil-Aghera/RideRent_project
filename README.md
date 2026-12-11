@@ -121,12 +121,3 @@ Customer Website will be online at: **`http://localhost:5173`**
 | **Database Test** | [http://127.0.0.1:8000/api/db-test](http://127.0.0.1:8000/api/db-test) | Live MySQL connection check |
 | **Dashboard Stats** | [http://127.0.0.1:8000/api/reports/dashboard-stats](http://127.0.0.1:8000/api/reports/dashboard-stats) | Real-time analytics |
 
----
-
-## 🔑 Default Test Accounts
-
-| Role | Email / Login | Password | Test Feature |
-|---|---|---|---|
-| **Administrator** | `admin@riderent.com` | `password123` | Full Admin Panel, Owner Approvals, Vehicle CRUD |
-| **Customer (John)** | `john@example.com` | `password123` | Bookings, Document uploads, Receipt viewing |
-| **Mobile OTP Login** | Any 10-digit mobile | OTP shown on screen / `123456` | OTP verification test |
