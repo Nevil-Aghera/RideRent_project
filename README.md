@@ -3,7 +3,6 @@
 A full-stack, enterprise-grade Car & Bike Rental Booking platform built with **React 19 + Vite** on the frontend, **Laravel 12 / PHP** REST APIs on the backend, and **MySQL (MariaDB)** via XAMPP.
 
 ---
-
 ## 🌟 Key Features Implemented 
 
 ### 1. Customer Website
