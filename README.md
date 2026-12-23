@@ -8,7 +8,7 @@ A full-stack, enterprise-grade Car & Bike Rental Booking platform built with **R
 ### 1. Customer Website
 - **Branding & Hero Search**: Rent a Car & Rent a Bike categories, multi-city selector (Ahmedabad, Surat, Vadodara, Rajkot, Mumbai), branch pickup point selection, and date/time pickers.
 - **Rental Options**:
-  - **Self-Drive (Without Driver)**: Free kilometre allowance per hour (e.g., 10-15 km/hr), extra-km rate, driving licence & ID requirement, and refundable security deposit.
+  - **Self-Drive (Without Driver)**: Free kilometre allowance per hour (e.g., 10-15 km/hr), extra-km rate, driving licence & ID requirement, and refundable security deposit. 
   - **Chauffeur (With Driver)**: Professional driver included, hourly driver charge, customer driving licence not required (only ID proof needed).
 - **Vehicle Catalog**: Live inventory from MySQL database, filters for category (cars/bikes), fuel types (Petrol, Diesel, Electric), transmission (Manual, Automatic), and search query.
 - **Dynamic Price Breakdown**: Real-time formula calculation validating hours, rental rates, included free kilometres, driver charges, 18% GST, and refundable security deposit.
